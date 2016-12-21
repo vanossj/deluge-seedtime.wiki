@@ -23,13 +23,10 @@ There is on special filter, the default filter with that should be at the bottom
       "filter": "tv", 
       "field": "label", 
       "stop_time": 0.05000000074505806
-    }, 
-    {
-      "filter": ".*", 
-      "field": "default", 
-      "stop_time": 0.10000000149011612
     }
-  ], 
+  ],
+  "remove_torrent": false,
+  "default_stop_time": 7.0, 
   "delay_time": 60
 }
 ```
